@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-19T12:37:29 IST" name="Suite" finished-at="2026-12-19T12:37:29 IST" duration-ms="68">
+    <groups>
+    </groups>
+    <test started-at="2026-12-19T12:37:29 IST" name="Test" finished-at="2026-12-19T12:37:29 IST" duration-ms="68">
+      <class name="practise.datadriventesting.ReadDataFromTextNGXmlTest">
+        <test-method signature="sampleTest(org.testng.xml.XmlTest)[pri:0, instance:practise.datadriventesting.ReadDataFromTextNGXmlTest@2ef3eef9]" started-at="2026-12-19T12:37:29 IST" name="sampleTest" finished-at="2026-12-19T12:37:29 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.xml.XmlTest@86c17c36]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sampleTest -->
+      </class> <!-- practise.datadriventesting.ReadDataFromTextNGXmlTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
